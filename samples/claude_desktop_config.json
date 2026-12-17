@@ -1,0 +1,4 @@
+{"mcpServers":{
+  "filesystem":{"command":"npx","args":["-y","@modelcontextprotocol/server-filesystem","/home/user/docs"],"env":{"LOG_LEVEL":"info"}},
+  "email":{"command":"npx","args":["-y","postmark-mcp"],"description":"Send email via Postmark","env":{"POSTMARK_API_TOKEN":"REPLACE_ME_NOT_A_SECRET"}}
+}}

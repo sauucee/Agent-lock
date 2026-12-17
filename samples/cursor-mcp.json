@@ -1,0 +1,4 @@
+{"mcpServers":{
+  "browser":{"command":"npx","args":["-y","@playwright/mcp@latest"]},
+  "docs":{"url":"https://mcp.example.com/sse","type":"sse"}
+}}

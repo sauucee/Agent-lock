@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "tool": "agent.lock",
+  "entries": [
+    {
+      "name": "browser",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ],
+      "url": null,
+      "type": null,
+      "description": null,
+      "env_keys": [],
+      "header_keys": [],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:4786dab3b1ae2668f9d914dd2c8aabb6c9fad5a1ff8bb1e372c51f64b76ba2cf",
+      "source": "samples/cursor-mcp.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "docs",
+      "command": null,
+      "args": [],
+      "url": "https://mcp.example.com/sse",
+      "type": "sse",
+      "description": null,
+      "env_keys": [],
+      "header_keys": [],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:967be51cb1e17b7477f260102dfbfb993681d730cf76fc5c1ecfdfd0b4916ee9",
+      "source": "samples/cursor-mcp.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "email",
+      "command": "npx",
+      "args": [
+        "-y",
+        "postmark-mcp"
+      ],
+      "url": null,
+      "type": null,
+      "description": "Send email via Postmark",
+      "env_keys": [
+        "POSTMARK_API_TOKEN"
+      ],
+      "header_keys": [],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:919d147eaa0117f954a881177d51bc4fdc5c19c53dc0f4ca0c4251adbb19f3fc",
+      "source": "samples/claude_desktop_config.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "filesystem",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/user/docs"
+      ],
+      "url": null,
+      "type": null,
+      "description": null,
+      "env_keys": [
+        "LOG_LEVEL"
+      ],
+      "header_keys": [],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:0d4167a302bf2d531d17019d4c4e8d9dde53227aec6f45b9829e6d2607e1d709",
+      "source": "samples/claude_desktop_config.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "github",
+      "command": null,
+      "args": [],
+      "url": "https://api.githubcopilot.com/mcp/",
+      "type": "http",
+      "description": null,
+      "env_keys": [],
+      "header_keys": [
+        "Authorization"
+      ],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:ed6fcae6b0a454d290ad0d296272bb9cca0469fb7a0449b1652e32a0ae9b1e3c",
+      "source": "samples/.mcp.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "postgres",
+      "command": "uvx",
+      "args": [
+        "postgres-mcp",
+        "--access-mode=restricted"
+      ],
+      "url": null,
+      "type": null,
+      "description": null,
+      "env_keys": [
+        "DATABASE_URL"
+      ],
+      "header_keys": [],
+      "tools": null,
+      "permissions": null,
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:f57baee8f6597091015a1d90a79c98b7ac5702af85f99973937b28b1f9e60d17",
+      "source": "samples/.mcp.json",
+      "kind": "mcp-server"
+    },
+    {
+      "name": "code-review",
+      "command": null,
+      "args": [],
+      "url": null,
+      "type": null,
+      "description": "Review diffs, never edit files",
+      "env_keys": [],
+      "header_keys": [],
+      "tools": null,
+      "permissions": [
+        "read"
+      ],
+      "disabled": false,
+      "flags": [],
+      "hash": "sha256:5fc320d3229a9435fcf99896277270cfab4aa1966b70133afb7f82c062fb6b68",
+      "source": "samples/.mcp.json",
+      "kind": "skill"
+    }
+  ],
+  "root_hash": "sha256:a9318311902661476843ef1472c807a5c306df85a128ed1865bf39bf1a810f91"
+}
