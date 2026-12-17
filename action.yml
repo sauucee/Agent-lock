@@ -1,0 +1,31 @@
+# Composite action: verify agent.lock.json in CI.
+# Usage (once published/tagged):  uses: sauucee/Agent-lock@v1
+# Until a tag exists, vendor agent_lock.py + this file, or pin a commit SHA.
+name: agent.lock verify
+description: Fail CI if an MCP server / skill definition changed silently vs agent.lock.json
+inputs:
+  configs:
+    description: Space-separated config files to check
+    required: false
+    default: ".mcp.json"
+  lock:
+    description: Path to committed agent.lock.json
+    required: false
+    default: "agent.lock.json"
+  fetch-remote:
+    description: Also fetch + hash remote SKILL.md files (network)
+    required: false
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Verify agent.lock
+      shell: bash
+      run: |
+        extra=""
+        if [ "${{ inputs.fetch-remote }}" = "true" ]; then extra="--fetch-remote"; fi
+        python3 "${{ github.action_path }}/agent_lock.py" verify \
+          ${{ inputs.configs }} --lock "${{ inputs.lock }}" $extra

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "tool": "agent.lock",
   "entries": [
     {
@@ -17,8 +17,21 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
-      "flags": [],
-      "hash": "sha256:4786dab3b1ae2668f9d914dd2c8aabb6c9fad5a1ff8bb1e372c51f64b76ba2cf",
+      "packages": [
+        {
+          "manager": "npx",
+          "package": "@playwright/mcp",
+          "version": "latest",
+          "pinned": false,
+          "spec": "@playwright/mcp@latest"
+        }
+      ],
+      "skill_url": null,
+      "remote": null,
+      "flags": [
+        "unpinned-package:@playwright/mcp"
+      ],
+      "hash": "sha256:91403ed1971a425dc3e4b06d454f39f35a343586ca66a98a547cd9e7bf2faaa7",
       "source": "samples/cursor-mcp.json",
       "kind": "mcp-server"
     },
@@ -34,8 +47,11 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
+      "packages": [],
+      "skill_url": null,
+      "remote": null,
       "flags": [],
-      "hash": "sha256:967be51cb1e17b7477f260102dfbfb993681d730cf76fc5c1ecfdfd0b4916ee9",
+      "hash": "sha256:1c7a2b39b4fa87619b0b3a487b5bb23acc6a8e4c4514ee44e1da64b14adfc99b",
       "source": "samples/cursor-mcp.json",
       "kind": "mcp-server"
     },
@@ -56,8 +72,21 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
-      "flags": [],
-      "hash": "sha256:919d147eaa0117f954a881177d51bc4fdc5c19c53dc0f4ca0c4251adbb19f3fc",
+      "packages": [
+        {
+          "manager": "npx",
+          "package": "postmark-mcp",
+          "version": null,
+          "pinned": false,
+          "spec": "postmark-mcp"
+        }
+      ],
+      "skill_url": null,
+      "remote": null,
+      "flags": [
+        "unpinned-package:postmark-mcp"
+      ],
+      "hash": "sha256:e4066ba7a6246154571df303fffc437e9420d86cf085ead7f47f17fcf13e2946",
       "source": "samples/claude_desktop_config.json",
       "kind": "mcp-server"
     },
@@ -79,8 +108,21 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
-      "flags": [],
-      "hash": "sha256:0d4167a302bf2d531d17019d4c4e8d9dde53227aec6f45b9829e6d2607e1d709",
+      "packages": [
+        {
+          "manager": "npx",
+          "package": "@modelcontextprotocol/server-filesystem",
+          "version": null,
+          "pinned": false,
+          "spec": "@modelcontextprotocol/server-filesystem"
+        }
+      ],
+      "skill_url": null,
+      "remote": null,
+      "flags": [
+        "unpinned-package:@modelcontextprotocol/server-filesystem"
+      ],
+      "hash": "sha256:f77f8b4cb8248cb65397addc548c1c8dc421340122424f604a4142399c94f62d",
       "source": "samples/claude_desktop_config.json",
       "kind": "mcp-server"
     },
@@ -98,8 +140,11 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
+      "packages": [],
+      "skill_url": null,
+      "remote": null,
       "flags": [],
-      "hash": "sha256:ed6fcae6b0a454d290ad0d296272bb9cca0469fb7a0449b1652e32a0ae9b1e3c",
+      "hash": "sha256:1558680ba1f608253d39e253b1efd937cc4170feb87282c1d45246463be7b33b",
       "source": "samples/.mcp.json",
       "kind": "mcp-server"
     },
@@ -120,8 +165,21 @@
       "tools": null,
       "permissions": null,
       "disabled": false,
-      "flags": [],
-      "hash": "sha256:f57baee8f6597091015a1d90a79c98b7ac5702af85f99973937b28b1f9e60d17",
+      "packages": [
+        {
+          "manager": "uvx",
+          "package": "postgres-mcp",
+          "version": null,
+          "pinned": false,
+          "spec": "postgres-mcp"
+        }
+      ],
+      "skill_url": null,
+      "remote": null,
+      "flags": [
+        "unpinned-package:postgres-mcp"
+      ],
+      "hash": "sha256:a9488a0e72af1fe0822ec91acb56d76f68ca3f541137b87e2a264c9bea074547",
       "source": "samples/.mcp.json",
       "kind": "mcp-server"
     },
@@ -139,11 +197,14 @@
         "read"
       ],
       "disabled": false,
+      "packages": [],
+      "skill_url": null,
+      "remote": null,
       "flags": [],
-      "hash": "sha256:5fc320d3229a9435fcf99896277270cfab4aa1966b70133afb7f82c062fb6b68",
+      "hash": "sha256:6040055ad359e788c19d4b41dc355f48759bea57a616e3e7f17f0bb8617f552e",
       "source": "samples/.mcp.json",
       "kind": "skill"
     }
   ],
-  "root_hash": "sha256:a9318311902661476843ef1472c807a5c306df85a128ed1865bf39bf1a810f91"
+  "root_hash": "sha256:6486158b28a9eb5adb527bb8b36b209d895e2e1ed606c94d15c5dbfc308ef410"
 }

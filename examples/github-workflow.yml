@@ -1,0 +1,26 @@
+# Example consumer workflow. Copy to .github/workflows/agent-lock.yml
+# in a repo that commits .mcp.json + agent.lock.json.
+name: agent.lock
+on:
+  push:
+  pull_request:
+  schedule:
+    # Daily re-check catches remote SKILL.md changes even with no commits.
+    - cron: "17 6 * * *"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Pin a tag/SHA once published; @main is for trying it out only.
+      - uses: sauucee/Agent-lock@main
+        with:
+          configs: ".mcp.json"
+          lock: "agent.lock.json"
+          fetch-remote: "true"
+      # No-action alternative, if you vendor agent_lock.py instead:
+      # - uses: actions/setup-python@v5
+      #   with: { python-version: "3.12" }
+      # - run: python3 agent_lock.py verify .mcp.json --lock agent.lock.json --fetch-remote
