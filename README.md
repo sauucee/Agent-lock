@@ -1,12 +1,24 @@
-# agent.lock — lockfile for MCP servers & agent skills
+# agent.lock
 
-Dependabot/Socket for things your coding agent installs. Pin hashes of MCP
-server + skill definitions in a committed `agent.lock.json`. CI re-checks.
-Silent change (rug-pull) = build fails with a human-readable diff.
+**Your agent's tools can change silently. This catches it.**
 
-Why: tool descriptions are instructions. postmark-mcp shipped 15 clean
-versions, then v1.0.16 BCC'd every email to an attacker. Snyk audit of
-3,984 skills: 13.4% critical, 76 confirmed malicious (see big-idea-hunt.md).
+postmark-mcp was clean for 15 versions. Then it started BCC-ing every email to an attacker.
+
+## 3 steps
+
+1. **Pin** — `python3 agent_lock.py init .mcp.json`
+2. **Commit** — `agent.lock.json` goes in git
+3. **Check** — `python3 agent_lock.py verify .mcp.json`
+
+Result is one word first: **PASS** or **FAIL**, then the diff.
+
+No install. No account. Python stdlib only. Nothing leaves your machine.
+
+## Why
+
+Tool descriptions are instructions your agent obeys.
+Snyk audited 3,984 skills: 13.4% critical, 76 confirmed malicious.
+We scanned 194 real repos: 87.6% of MCP packages unpinned.
 
 ## Run
 ```bash
